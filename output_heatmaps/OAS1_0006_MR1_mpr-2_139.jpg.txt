@@ -1,0 +1,13 @@
+Prediction: No Alzheimer
+Confidence: 91.76%
+
+Observations from Heatmap:
+- Moderate localized activations present.
+- Possible early structural variations.
+
+Interpretation:
+- Model predicts normal condition.
+- Activations likely represent general anatomical attention.
+
+Note:
+- Heatmap shows model attention, not exact disease boundary.

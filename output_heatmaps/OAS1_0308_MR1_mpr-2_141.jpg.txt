@@ -1,0 +1,14 @@
+Prediction: Alzheimer (Moderate Dementia)
+Confidence: 99.88%
+
+Observations from Heatmap:
+- Low activation intensity observed.
+- No strong abnormal focus regions detected.
+- Brain structure appears normal.
+
+Interpretation:
+- Model detects Alzheimer-related changes.
+- Stage identified: Moderate Dementia
+
+Note:
+- Heatmap shows model attention, not exact disease boundary.

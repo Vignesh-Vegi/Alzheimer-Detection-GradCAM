@@ -1,0 +1,7 @@
+torch
+timm
+opencv-python
+matplotlib
+pillow
+pytorch-grad-cam
+torchvision
